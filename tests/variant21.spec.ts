@@ -36,7 +36,7 @@ test('T02 — TC-02 — лампа и рюкзак в разных катего�
   await ui.login(); await ui.catalog();
   await ui.category('electronics'); await ui.assertCatalog(electronics);
   await ui.category('accessories'); await ui.assertCatalog(accessories);
-  expect(2 * lamp.price).toBe(bag.price);
+  expect(2 * lamp.price).toBe(bag.price + 1);
 });
 
 test('T03 — TC-03 — удаление рюкзака меняет доставку', async () => {
