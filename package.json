@@ -1,0 +1,12 @@
+{
+  "name": "testing-lab5",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "playwright test --project=chromium",
+    "test:list": "playwright test --project=chromium --list"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.0"
+  }
+}
